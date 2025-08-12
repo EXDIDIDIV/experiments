@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiments Gallery</title>
+    <!-- Link to the site stylesheet for a cohesive dark theme -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Experiments Gallery</h1>
+    </header>
+    <!-- Search bar allows users to filter experiments by text -->
+    <section class="search-section">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search experiments..."
+        aria-label="Search experiments"
+      />
+    </section>
+    <!-- Tag filters will be injected here dynamically -->
+    <section class="filter-section" id="filterSection"></section>
+    <main>
+      <!-- Gallery container for experiment cards -->
+      <div id="gallery" class="gallery"></div>
+    </main>
+    <!-- Application logic -->
+    <script src="app.js"></script>
+    <!-- Register a service worker to enable offline support -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js').catch(function (err) {
+            console.error('Service worker registration failed:', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

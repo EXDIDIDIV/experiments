@@ -1,0 +1,18 @@
+[
+  {
+    "id": "exp1",
+    "title": "Experiment 1",
+    "description": "This is the first experiment. Replace this description with a summary of your project.",
+    "tags": ["sample", "demo"],
+    "coverImage": "exp1/cover.png",
+    "folder": "exp1"
+  },
+  {
+    "id": "exp2",
+    "title": "Experiment 2",
+    "description": "This is the second experiment. Use this field to give visitors a taste of what they will discover.",
+    "tags": ["demo", "preview"],
+    "coverImage": "exp2/cover.png",
+    "folder": "exp2"
+  }
+]
